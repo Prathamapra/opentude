@@ -397,6 +397,33 @@ const FAQS = [
   }
 ];
 
+const TEAM_D4U_MEMBERS = [
+  {
+    name: 'Kartik Urankar',
+    role: 'Team Leader',
+    initials: 'KU',
+    focus: 'Product Vision, Cohort Architecture & Execution Strategy'
+  },
+  {
+    name: 'Uday Tiwari',
+    role: 'Design and Thinking',
+    initials: 'UT',
+    focus: 'Monochrome Design System, UX Flows & Learner Experience'
+  },
+  {
+    name: 'Pradyuman Puranik',
+    role: 'Technical',
+    initials: 'PP',
+    focus: 'AI Roadmap Engine, Doubt Solver & Core Systems Engineering'
+  },
+  {
+    name: 'Pratham Bhat',
+    role: 'Technical',
+    initials: 'PB',
+    focus: 'Live Classroom Grid, UPI Escrow Logic & Full-Stack Infrastructure'
+  }
+];
+
 // --- REUSABLE ANIMATED COUNTER HOOK ---
 function AnimatedCounter({ end, suffix = '', prefix = '', duration = 1600 }) {
   const [count, setCount] = useState(0);
@@ -2004,6 +2031,47 @@ export function App() {
                       </div>
                     </div>
                   </div>
+                </div>
+              </section>
+
+              {/* Built by Team D4U Section */}
+              <section className="max-w-5xl mx-auto py-16 px-6 sm:px-12 space-y-8">
+                <div className="flex flex-wrap items-end justify-between gap-4">
+                  <div>
+                    <span className="text-xs font-mono-code uppercase tracking-widest text-[#64748B]">
+                      Creators &amp; Engineering Collective
+                    </span>
+                    <h2 className="text-2xl sm:text-3xl font-bold tracking-tight mt-1">
+                      Built by Team D4U
+                    </h2>
+                  </div>
+                  <span className="text-xs font-mono-code px-3 py-1 rounded-full border border-[#64748B]/30 text-[#64748B]">
+                    TEAM D4U • OPENTUDE CORE
+                  </span>
+                </div>
+
+                <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                  {TEAM_D4U_MEMBERS.map((member) => (
+                    <div
+                      key={member.name}
+                      className={`p-5 rounded-2xl border flex flex-col justify-between space-y-4 transition-all ${theme.card}`}
+                    >
+                      <div className="space-y-3">
+                        <div className="w-10 h-10 rounded-xl bg-[#171717] text-white dark:bg-white dark:text-[#171717] flex items-center justify-center font-mono-code font-bold text-xs">
+                          {member.initials}
+                        </div>
+                        <div>
+                          <h3 className="font-bold text-base leading-snug">{member.name}</h3>
+                          <div className="text-xs font-mono-code text-[#64748B] mt-0.5">
+                            {member.role}
+                          </div>
+                        </div>
+                      </div>
+                      <p className={`text-xs leading-relaxed pt-3 border-t border-neutral-200 dark:border-neutral-800 ${theme.mutedText}`}>
+                        {member.focus}
+                      </p>
+                    </div>
+                  ))}
                 </div>
               </section>
             </div>
@@ -4004,15 +4072,42 @@ export function App() {
                   </button>
                 </form>
               )}
+
+              {/* Team D4U Attribution Card */}
+              <div className={`p-6 rounded-2xl border space-y-4 ${theme.surface}`}>
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <div className="text-[10px] font-mono-code uppercase tracking-wider text-[#64748B]">
+                      Platform Credits
+                    </div>
+                    <h2 className="font-bold text-base">Crafted by Team D4U</h2>
+                  </div>
+                  <span className="text-xs font-mono-code text-[#64748B]">opentude Initiative</span>
+                </div>
+                <div className="grid sm:grid-cols-2 gap-3 text-xs">
+                  {TEAM_D4U_MEMBERS.map((m) => (
+                    <div
+                      key={m.name}
+                      className={`p-3 rounded-xl border flex items-center justify-between ${theme.card}`}
+                    >
+                      <span className="font-semibold">{m.name}</span>
+                      <span className="font-mono-code text-[11px] text-[#64748B]">{m.role}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
             </div>
           )}
         </main>
 
         {/* ==================== MINIMAL ONE-LINE FOOTER ==================== */}
         <footer className={`border-t px-6 sm:px-10 py-5 text-xs ${theme.sidebar} ${theme.mutedText}`}>
-          <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
-            <div>© {new Date().getFullYear()} opentude — Replaceing the mainstream education.</div>
-            <div className="flex items-center gap-5 font-mono-code">
+          <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-3">
+            <div className="text-center lg:text-left">
+              © {new Date().getFullYear()} opentude — Replaceing the mainstream education. • Built by{' '}
+              <span className="font-semibold text-[#171717] dark:text-white">Team D4U</span> (Kartik Urankar, Uday Tiwari, Pradyuman Puranik, Pratham Bhat)
+            </div>
+            <div className="flex flex-wrap items-center justify-center gap-5 font-mono-code">
               <button onClick={() => navigateTo('roadmaps')} className="hover:underline">
                 Roadmaps
               </button>
