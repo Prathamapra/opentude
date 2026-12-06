@@ -399,7 +399,7 @@ const FAQS = [
 
 const TEAM_D4U_MEMBERS = [
   {
-    name: 'Kartik Urankar',
+    name: 'Kartik P Uranakar',
     role: 'Team Leader',
     initials: 'KU',
     focus: 'Product Vision, Cohort Architecture & Execution Strategy'
