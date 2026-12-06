@@ -411,7 +411,7 @@ const TEAM_D4U_MEMBERS = [
     focus: 'Monochrome Design System, UX Flows & Learner Experience'
   },
   {
-    name: 'Pradyuman Puranik',
+    name: 'Pradyumna Puranik',
     role: 'Technical',
     initials: 'PP',
     focus: 'AI Roadmap Engine, Doubt Solver & Core Systems Engineering'
