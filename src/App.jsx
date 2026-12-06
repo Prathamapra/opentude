@@ -4105,7 +4105,7 @@ export function App() {
           <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-3">
             <div className="text-center lg:text-left">
               © {new Date().getFullYear()} opentude — Replaceing the mainstream education. • Built by{' '}
-              <span className="font-semibold text-[#171717] dark:text-white">Team D4U</span> (Kartik Urankar, Uday Tiwari, Pradyuman Puranik, Pratham Bhat)
+              <span className="font-semibold text-[#171717] dark:text-white">Team D4U</span> (Kartik P Uranakar, Uday Tiwari, Pradyuman Puranik, Pratham Bhat)
             </div>
             <div className="flex flex-wrap items-center justify-center gap-5 font-mono-code">
               <button onClick={() => navigateTo('roadmaps')} className="hover:underline">
