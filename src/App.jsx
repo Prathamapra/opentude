@@ -405,7 +405,7 @@ const TEAM_D4U_MEMBERS = [
     focus: 'Product Vision, Cohort Architecture & Execution Strategy'
   },
   {
-    name: 'Uday Tiwari',
+    name: 'aneesh Tiwari',
     role: 'Design and Thinking',
     initials: 'UT',
     focus: 'Monochrome Design System, UX Flows & Learner Experience'
